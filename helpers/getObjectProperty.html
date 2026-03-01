@@ -1,0 +1,19 @@
+<html>
+  <body>
+    <script nonce="aem-qspartners">
+      document.addEventListener('DOMContentLoaded', function () {
+        const origin = window.location.origin;
+        let targetErrorPage =
+          '/content/qs-partners/us/en/admin-pages/error.html';
+
+        if (origin.includes('qspartners')) {
+          targetErrorPage = '/error'; // /error is the vanity url for /content/qs-partners/us/en/admin-pages/error.html
+        }
+        if (origin.includes('qssecurity')) {
+          targetErrorPage = '/qss-error'; // /qss-error is the vanity url for /content/qs-security/us/en/home/error.html
+        }
+        window.location.href = targetErrorPage;
+      });
+    </script>
+  </body>
+</html>

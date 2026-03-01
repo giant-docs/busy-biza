@@ -1,0 +1,27 @@
+html{scroll-behavior:smooth}
+.container{max-width:100% !important;padding:0 !important;margin:0 !important}
+.rte-copy{display:flex;flex-direction:column;gap:var(--spacing-100);a{text-decoration:underline;color:var(--color-on-neutral-text-link-default)}
+ul,ol{display:flex;flex-direction:column;letter-spacing:.2px;list-style-position:inside}
+ol{list-style-type:auto}
+ul{margin-left:var(--spacing-300);list-style:revert;li{padding-left:var(--spacing-50)}
+}
+b{font-family:'Karbon-medium';font-weight:500}
+}
+.typography-button-standard{top:1px}
+.s7responsiveContainer,.fluidimage,.s7dm-dynamic-media{height:100%;width:100%;object-fit:cover}
+.filtermenu{[data-testid='interactiveCardPressable'],[data-testid='outerCard'],[data-testid='innerCard']{height:100%}
+}
+.filtermenu{div[data-testid='sectionHeaderContainer']{>button{>div:nth-child(2){padding-left:24px;padding-left:var(--spacing-200)}
+}
+}
+}
+.featuredaircraftpopover{[data-testid='iconButton-container']{[data-testid='iconButton-icon']{color:#fff}
+}
+}
+.featuredaircraftpopover{[data-testid='interactiveCardPressable']{height:100%}
+}
+.filtermenu{div[data-testid='sectionHeaderContainer']{>button{>div:nth-child(1){>div{font-family:Karbon-Regular}
+}
+}
+}
+}
